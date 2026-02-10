@@ -1,0 +1,27 @@
+{
+  "agent_name": "Hi Agent",
+  "agent_id": "698af33a1b893c8db783d757",
+  "test_input": "Hello there!",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "Warm greeting and friendly response.",
+      "data": {
+        "greeting": "Hi there!",
+        "message": "It's great to hear from you! How's your day going?"
+      }
+    },
+    "metadata": {
+      "agent_name": "Hi Agent",
+      "timestamp": "2024-06-20T15:29:50Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.greeting": "string",
+    "result.data.message": "string"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T00:00:00Z"
+}

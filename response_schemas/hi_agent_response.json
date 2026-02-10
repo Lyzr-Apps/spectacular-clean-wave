@@ -1,0 +1,51 @@
+{
+  "agent_name": "Hi Agent",
+  "agent_id": "698af33a1b893c8db783d757",
+  "agent_purpose": "Friendly greeting and simple conversation agent",
+  "description": "Standard text agent that provides friendly greetings. Returns a summary string and a data object containing greeting and message strings.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "greeting": "string",
+        "message": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Provided a cheerful greeting and sample response.",
+      "data": {
+        "greeting": "Hi there!",
+        "message": "It's great to hear from you! How can I brighten your day today?"
+      }
+    },
+    "metadata": {
+      "agent_name": "Hi Agent",
+      "timestamp": "2024-06-12T15:07:25Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T08:59:34.338718",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Provided a cheerful greeting and sample response.",
+      "data": {
+        "greeting": "Hi there!",
+        "message": "It's great to hear from you! How can I brighten your day today?"
+      }
+    },
+    "metadata": {
+      "agent_name": "Hi Agent",
+      "timestamp": "2024-06-12T15:07:25Z"
+    }
+  }
+}

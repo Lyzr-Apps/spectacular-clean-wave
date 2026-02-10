@@ -1,0 +1,24 @@
+{
+  "agent_name": "Hi Agent",
+  "agent_id": "698af33a1b893c8db783d757",
+  "test_message": "Hello there!",
+  "expected_purpose": "Friendly greeting and simple conversation agent",
+  "timestamp": "2026-02-10T08:59:17.973133",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "Warm greeting and friendly response.",
+      "data": {
+        "greeting": "Hi there!",
+        "message": "It's great to hear from you! How's your day going?"
+      }
+    },
+    "metadata": {
+      "agent_name": "Hi Agent",
+      "timestamp": "2024-06-20T15:29:50Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Warm greeting and friendly response.\",\n    \"data\": {\n      \"greeting\": \"Hi there!\",\n      \"message\": \"It's great to hear from you! How's your day going?\"\n    }\n  },\n  \"metadata\": {\"agent_name\": \"Hi Agent\", \"timestamp\": \"2024-06-20T15:29:50Z\"}\n}"
+}

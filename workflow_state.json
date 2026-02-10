@@ -1,0 +1,31 @@
+{
+  "agents": [
+    {
+      "agent_id": "698af33a1b893c8db783d757",
+      "name": "Hi Agent",
+      "description": "A friendly, fast-responding agent that greets users with Hi and engages in simple, cheerful conversation",
+      "agent_type": "Single",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false,
+        "knowledge_base": false
+      }
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {"id": "input", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+      {"id": "hi_agent", "type": "Agent", "label": "Hi Agent", "nodeCategory": "agent"},
+      {"id": "output", "type": "Output", "label": "Response", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input", "target": "hi_agent"},
+      {"source": "hi_agent", "target": "output"}
+    ]
+  }
+}
